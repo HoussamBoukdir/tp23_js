@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let t1=new Array();
+        console.log(t1.length);
+
+        console.log("");
+        let t2=new Array(3);
+        console.log(t2.length);
+        console.log(t2[0]);
+
+        let t3=new Array ("A","B","C");
+        let t4=["A","B","C","A"];
+        t4[1]="cc";
+        console.log(t4);
+
+        t4.push("E");
+        t4.unshift("A");
+        console.log(t4);
+
+        console.log(t4.indexOf("A",2));
+
+        console.log("");
+        let t5 = ["A","B",,"D"];
+        t5[5]="F";
+        console.log(t5.length);
+        for(let i in t5){
+            console.log(i);
+        }
+
+        let t6=[];
+        for(let x of t5){
+            if(x!==undefined){
+                t6.push(x);
+            }
+        }
+        console.log(t6);
+        console.log(t6.pop());
+        console.log(t6);
+        console.log(t6.shift());
+        console.log(t6);
+
+    </script> 
+    
+    
+</body>
+</html>
